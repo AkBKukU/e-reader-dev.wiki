@@ -1,5 +1,6 @@
 # [Home](https://github.com/AkBKukU/e-reader-dev/wiki)
 * ### [E-Reader GBA API](https://github.com/AkBKukU/e-reader-dev/wiki/E%E2%80%90Reader-GBA-API)
+  * [System](https://github.com/AkBKukU/e-reader-dev/wiki/System-API-Functions)
   * [Sprites](https://github.com/AkBKukU/e-reader-dev/wiki/Sprite-API-Functions)
   * [Sounds](https://github.com/AkBKukU/e-reader-dev/wiki/Sound-API-Functions)
   * [Math](https://github.com/AkBKukU/e-reader-dev/wiki/Math-API-Functions)
