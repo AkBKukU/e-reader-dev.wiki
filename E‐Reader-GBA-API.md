@@ -4,5 +4,6 @@ The E-Reader extends the standard functions of the GBA making it easier to devel
 * [System](https://github.com/AkBKukU/e-reader-dev/wiki/System-API-Functions)
 * [Sprites](https://github.com/AkBKukU/e-reader-dev/wiki/Sprite-API-Functions)
 * [Backgrounds](https://github.com/AkBKukU/e-reader-dev/wiki/Background-API-Functions)
+* [Regions](https://github.com/AkBKukU/e-reader-dev/wiki/Region-API-Functions)
 * [Sounds](https://github.com/AkBKukU/e-reader-dev/wiki/Sound-API-Functions)
 * [Math](https://github.com/AkBKukU/e-reader-dev/wiki/Math-API-Functions)
