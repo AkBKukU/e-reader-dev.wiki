@@ -15,7 +15,9 @@ Fills region with color set with `ERAPI_SetRegionColor`
 
 ### ERAPI_SetRegionColor(a,b) 
 - a: Region
-- b: Color code
+- b: Background palette index
+
+The colors use the palette defined with [ERAPI_SetBackgroundPalette](https://github.com/AkBKukU/e-reader-dev/wiki/Background-API-Functions#erapi_setbackgroundpaletteabc)
 
 ## Drawing
 
@@ -42,13 +44,19 @@ Line color set with `ERAPI_SetRegionColor`
 
 ## Text
 ### ERAPI_SetTextColor(a,b,c) 
+- a: Region
+- b: Text color
+- c: Background color
+
+The colors use the palette defined with [ERAPI_SetBackgroundPalette](https://github.com/AkBKukU/e-reader-dev/wiki/Background-API-Functions#erapi_setbackgroundpaletteabc)
+
 ### ERAPI_DrawText(a,b,c,d) 
 - a: Region
 - b: x position in pixels in region
 - c: y position in pixels in region
 - d: Text
 ### ERAPI_SetTextSize(a,b) 
-### ERAPI_SetBackgroundModeRaw(a) 
+
 ### ERAPI_GetTextWidth(a,b) 
 - a: Region
 - b: Text
