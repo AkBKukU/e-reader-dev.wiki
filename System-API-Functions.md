@@ -1,8 +1,15 @@
 
 ## Setup
 ### ERAPI_SoftReset() 
-### ERAPI_InitMemory(a) 
-### ERAPI_GetExitCount() 
+### ERAPI_InitMemory(a)
+Example: 
+
+    ERAPI_InitMemory( (ERAPI_RAM_END - (u32)__end) >> 10);
+
+### ERAPI_GetExitCount()
+ 
+### ERAPI_ClearPalette()
+Clears all color data in loaded palettes.
 
 ## Input
 ### ERAPI_GetKeyStateSticky()
@@ -34,7 +41,6 @@ This must be called at the start of your game. The E-Reader fades out just befor
 ### ERAPI_FadeOut(a) 
 - a: Frame count for animation
 
-### ERAPI_ClearPalette() 
 
 ## Storage
 
