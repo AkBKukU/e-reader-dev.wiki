@@ -19,10 +19,10 @@ There are no native functions for arbitrarily drawing to the screen/framebuffer.
 ## Drawing
 
 ### ERAPI_SetPixel(a,b,c) 
+### ERAPI_GetPixel(a,b,c) 
 - a: Region
 - b: x position in pixels
 - c: y position in pixels
-### ERAPI_GetPixel(a,b,c) 
 ### ERAPI_DrawLine(a,b,c,d,e) 
 ### ERAPI_DrawRect(a,b,c,d,e,f) 
 
