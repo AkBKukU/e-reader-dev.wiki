@@ -28,6 +28,9 @@ Call this after you have finished positioning all sprites, backgrounds, and regi
 
 ### ERAPI_FadeIn(a) 
 - a: Frame count for animation
+
+This must be called at the start of your game. The E-Reader fades out just before running your code and will stay dark if not done.
+
 ### ERAPI_FadeOut(a) 
 - a: Frame count for animation
 
