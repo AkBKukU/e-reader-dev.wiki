@@ -13,8 +13,14 @@ There are four background layers available. Each of them are 32x32 titles in siz
 - a: Background Layer
 - b: Background struct
 
-### ERAPI_SetBackgroundPalette(a,b,c)                 
-### ERAPI_GetBackgroundPalette(a,b,c)                 
+### ERAPI_SetBackgroundPalette(a,b,c)
+- a: Palette array
+- b: Palette memory offset
+- c: Palette size
+### ERAPI_GetBackgroundPalette(a,b,c)
+- a: Palette array pointer
+- b: Palette memory offset
+- c: Palette size
 
 ## Visual
 ### ERAPI_SetBackgroundOffset(a,b,c)                  
