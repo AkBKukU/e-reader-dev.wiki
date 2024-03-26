@@ -11,6 +11,7 @@ There are no native functions for arbitrarily drawing to the screen/framebuffer.
 
 ### ERAPI_ClearRegion(a) 
 - a: Region
+Fills region with color set with `ERAPI_SetRegionColor`
 
 ### ERAPI_SetRegionColor(a,b) 
 - a: Region
@@ -19,11 +20,24 @@ There are no native functions for arbitrarily drawing to the screen/framebuffer.
 ## Drawing
 
 ### ERAPI_SetPixel(a,b,c) 
+- a: Region
+- b: x position in pixels
+- c: y position in pixels
+
+Sets pixel to color set with `ERAPI_SetRegionColor`
 ### ERAPI_GetPixel(a,b,c) 
 - a: Region
 - b: x position in pixels
 - c: y position in pixels
-### ERAPI_DrawLine(a,b,c,d,e) 
+### ERAPI_DrawLine(a,b,c,d,e,f) 
+- a: Region
+- b: start x position in pixels
+- c: start y position in pixels
+- d: start x position in pixels
+- e: start y position in pixels
+- f: frame count to draw line over
+
+Line color set with `ERAPI_SetRegionColor`
 ### ERAPI_DrawRect(a,b,c,d,e,f) 
 
 ## Text
