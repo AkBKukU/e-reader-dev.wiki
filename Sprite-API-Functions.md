@@ -2,7 +2,9 @@ Sprites are supported at a hardware level on the GBA. The E-Reader adds even mor
 
 ## Management
 ### ERAPI_SpriteCreateSystem(a,b)                     
-### ERAPI_SpriteCreateCustom(a,b)                     
+### ERAPI_SpriteCreateCustom(a,b)     
+- a: Palette index
+- b: ERAPI_SPRITE
 ### ERAPI_SpriteFree(a)
 - a: Sprite Handle
 ### ERAPI_SetSpriteVisible(a,b)       
