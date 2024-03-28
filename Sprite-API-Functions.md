@@ -7,9 +7,10 @@ Sprites are supported at a hardware level on the GBA. The E-Reader adds even mor
 - b: ERAPI_SPRITE
 ### ERAPI_SpriteFree(a)
 - a: Sprite Handle
-### ERAPI_SetSpriteVisible(a,b)       
+### ERAPI_SpriteShow(a)       
 - a: Sprite Handle
-- b: 0 = Hide , 1 = Show
+### ERAPI_SpriteHide(a)       
+- a: Sprite Handle
 
 ## Movement
 ### ERAPI_SetSpritePos(a,b,c)       
