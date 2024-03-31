@@ -18,6 +18,12 @@ There are four background layers available. Each of them are 32x32 titles in siz
 - b: Palette memory offset
 - c: Palette size
 
+### ERAPI_PaletteBackgroundSet(a,b,c,d)
+- a: Palette array pointer
+- b: Palette memory offset
+- c: u8 Color Index (0-15)
+- d: Palette size
+
 If you want to manually specify palette colors using 24b hex values you can convert them to the 15b values needed with the following Macro:
 
     #define RGB(a) ((a>>16)/8 | (((a&0xFF00)>>8)/8)<<5 | ((a&0xFF)/8) << 10)
@@ -29,6 +35,12 @@ If you want to manually specify palette colors using 24b hex values you can conv
 - a: Palette array pointer
 - b: Palette memory offset
 - c: Palette size
+
+### ERAPI_PaletteBackgroundGet(a,b,c,d)
+- a: Palette array pointer
+- b: Palette memory offset
+- c: u8 Color Index (0-15)
+- d: Palette size
 
 ## Visual
 ### ERAPI_SetBackgroundOffset(a,b,c)                  
