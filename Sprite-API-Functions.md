@@ -14,6 +14,12 @@ Sprites are supported at a hardware level on the GBA. The E-Reader adds even mor
 ### ERAPI_SpriteHide(a)       
 - a: Sprite Handle
 
+### ERAPI_SetSpritePalette(a,b,c)
+### ERAPI_GetSpritePalette(a,b,c)
+### ERAPI_SpriteSetPaletteIndex(a,b)
+- a: u16 Sprite Handle
+- b: u8 Palette Index (0-15)
+
 ## Movement
 ### ERAPI_SetSpritePos(a,b,c)       
 - a: Sprite Handle
